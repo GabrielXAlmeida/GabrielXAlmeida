@@ -1,4 +1,4 @@
-# 👩🏻‍💻 Gabriel XAvier de Almeida
+# 👨🏻‍💻 Gabriel XAvier de Almeida
 
 **`< Estudante de Programção />`**
 
